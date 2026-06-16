@@ -1,0 +1,9 @@
+node_modules
+dist
+.git
+.gitlab
+.vscode
+.idea
+coverage
+npm-debug.log*
+*.local
